@@ -1,6 +1,6 @@
 cask "rens" do
-  version "0.2.4"
-  sha256 "ee2ba7cd0e0c9386e0dc4fe9881c3fd62ab2dcb639a5caf920ba98f778bf2332"
+  version "0.2.5"
+  sha256 "0a2242459b9a17b91efe616f53aaa5dc7b91cee2eba782b23c9a7e16c114debc"
 
   url "https://github.com/rvvg/rens/releases/download/v#{version}/Rens-#{version}-macos-arm64.dmg"
   name "Rens"
